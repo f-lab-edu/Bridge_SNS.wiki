@@ -15,6 +15,9 @@
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 특정 사용자가 작성한 모든 포스트를 조회하기 위해 '피드 조회 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 수정하기 위해 '포스트 수정 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 삭제하기 위해 '포스트 삭제 기능'이 필요하다.   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트에 댓글을 작성하기 위해 '댓글 작성 기능'이 필요하다.   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 댓글을 삭제하기 위해 '댓글 삭제 기능'이 필요하다.   
+
 
 
 ## :memo: Follow
@@ -24,7 +27,7 @@
 
 ## :memo: Like
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 어떠한 포스트를 다른 사용자들과 공유하기 위해 '좋아요 기능'이 필요하다.   
-&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 공유 중인 포스트를 더 이상 공유하지 않기 위해 '좋아요 취소 기능'이 필요하다.   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트의 공유를 취소하기 위해 '좋아요 취소 기능'이 필요하다.   
 
 
 ## :memo: Alarm
