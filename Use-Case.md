@@ -16,7 +16,7 @@
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 수정하기 위해 '포스트 수정 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 삭제하기 위해 '포스트 삭제 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트에 댓글을 작성하기 위해 '댓글 작성 기능'이 필요하다.   
-&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트를 댓글을 삭제하기 위해 '댓글 삭제 기능'이 필요하다.   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 포스트에 본인이 작성한 댓글을 삭제하기 위해 '댓글 삭제 기능'이 필요하다.   
 
 
 
