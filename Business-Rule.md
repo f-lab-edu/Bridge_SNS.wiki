@@ -1,6 +1,6 @@
 # :file_folder: Bridge-SNS의 Business Logic
 
-## :memo: User
+## ⚠️ User
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: Bridge SNS를 이용하기 위해서는 `회원가입`을 해야한다.  
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자가 업로드하는 하나의 글은 `Post`이며, 사용자가 업로드한 글이 모여있는 사용자 페이지를 `Feed`라 칭한다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자는 `메인 페이지`에서 자신과 자신이 팔로우한 사람들의 게시물만 볼 수 있다.   
