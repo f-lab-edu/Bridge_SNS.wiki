@@ -1,6 +1,6 @@
 # 📁 Bridge-SNS의 Use Case
 
-## 📝 사용자
+## 📝 User
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자는 Bridge 서비스의 회원이 되기 위해서 '회원가입 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자의 아이디가 다른 사용자의 아이디와 겹치지 않도록 '아이디 중복검사 기능'이 필요하다.   
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자는 Bridge 서비스를 이용하기 위해서 '로그인 기능'이 필요하다.   
