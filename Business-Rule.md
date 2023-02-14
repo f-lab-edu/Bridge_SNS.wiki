@@ -1,4 +1,4 @@
-# :file_folder: Bridge-SNS의 Business Logic
+# 📁 Bridge-SNS의 Business Logic
 
 ## 📝 User
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: Bridge SNS를 이용하기 위해서는 `회원가입`을 해야한다.  
