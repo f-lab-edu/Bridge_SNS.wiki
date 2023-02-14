@@ -1,4 +1,4 @@
-# :file_folder: Bridge-SNS의 Use Case
+# 📁 Bridge-SNS의 Use Case
 
 ## :memo: 사용자
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 사용자는 Bridge 서비스의 회원이 되기 위해서 '회원가입 기능'이 필요하다.   
