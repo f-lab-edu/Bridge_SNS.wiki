@@ -17,7 +17,9 @@
 
 
 ## 📝 Caching Layer
-&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: Redis와 Memcached를 사용할 수 있다고 판단   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: DB에 매 번 접근하여 자료를 갖고오는 것은 성능 측면에서 매우 비효율적이라고 판단   
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 따라서 Caching Layer를 두어 자주 사용되는 자료에 빠르게 접근하는 것이 성능 향상에 기여한다고 생각하였다        
+&nbsp;&nbsp;&nbsp;&nbsp;:radio_button: 여기서 선택지로 Redis와 Memcached를 찾았음      
 &nbsp;&nbsp;&nbsp;&nbsp;:radio_button: Web SNS에는 다양한 데이터 구조를 사용 가능하고 영구 저장소, 데이터 셋의 복제와 샤딩 등을 지원하는 Redis가 보다 적합하다고 판단   
 
 
